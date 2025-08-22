@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mi - Mi Currículum</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: #aeeef0;
+            padding: 20px;
+            text-align: center;
+            background-image: url('attached_assets/IMG_20250819_121858_285_1755623957999.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #666;
+            padding: 5px;
+        }
+
+        .cv-container {
+            display: flex;
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            min-height: 800px;
+        }
+
+        .left-column {
+            width: 35%;
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border: 4px solid white;
+            margin-bottom: 20px;
+        }
+
+        .name-title {
+            margin-bottom: 40px;
+        }
+
+        .name-title h1 {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .name-title h2 {
+            font-size: 14px;
+            font-weight: normal;
+            color: #bdc3c7;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            background-color: rgba(255,255,255,0.1);
+            padding: 10px;
+            margin: 30px -30px 20px -30px;
+            text-align: center;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .contact-item::before {
+            content: "▶";
+            margin-right: 10px;
+            color: #3498db;
+        }
+
+        .right-column {
+            width: 65%;
+            padding: 40px;
+            background-color: #ffffff;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h3 {
+            color: #2c3e50;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .education-item, .experience-item {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 3px solid #ecf0f1;
+        }
+
+        .year {
+            color: #3498db;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .institution, .company {
+            font-weight: bold;
+            color: #2c3e50;
+            margin: 5px 0;
+        }
+
+        .degree, .position {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        footer {
+            background-color: #cfd8b6;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .cv-container {
+                flex-direction: column;
+                margin: 10px;
+            }
+
+            .left-column, .right-column {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="background-color: rgba(174, 238, 240, 0.8); padding: 20px; text-align: center;">
+            <h1 style="margin: 0; color: #666; text-shadow: 1px 1px 2px rgba(255,255,255,0.8);">Sobre mi - Mi Currículum</h1>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="sobremi.html">sobre mi</a>
+        <a href="contacto.html">contacto</a>
+    </nav>
+
+    <div class="cv-container">
+        <div class="left-column">
+            <img src="attached_assets/IMG_20250819_121858_285_1755706922423.jpg" alt="Eduar Andres Avila Lopez" class="profile-photo">
+
+            <div class="name-title">
+                <h1>EDUAR ANDRES AVILA LOPEZ</h1>
+                <h2>Asistente veterinario</h2>
+            </div>
+
+            <div class="section-title">CONTACTO</div>
+            <div class="contact-info">
+                <div class="contact-item">Tel: 3169315484</div>
+                <div class="contact-item">Documento: 1115359123</div>
+                <div class="contact-item">Borrero Ayerbe, Barrio La Laguna - Dagua, Valle del Cauca</div>
+        </div>
+        </div>
+
+        <div class="right-column">
+            <div class="section">
+                <h3>PERFIL PROFESIONAL</h3>
+                <p>Joven profesional recién graduado del bachillerato académico con sólida formación en competencias básicas y ciudadanas. Cuento con experiencia práctica en el sector veterinario, donde he desarrollado habilidades de atención al cliente, manejo de animales y trabajo en equipo. Me caracterizo por ser una persona responsable, proactiva y con gran capacidad de adaptación a nuevos entornos de trabajo. Busco oportunidades de crecimiento profesional donde pueda aplicar mis conocimientos y seguir aprendiendo.</p>
+            </div>
+
+            <div class="section">
+                <h3>OBJETIVOS PROFESIONALES</h3>
+                <p>Mi objetivo a corto plazo es continuar desarrollándome en el área veterinaria, ampliando mis conocimientos técnicos y especializándome en el cuidado animal. A mediano plazo, aspiro a estudiar Medicina Veterinaria o carreras afines que me permitan profundizar en esta vocación. A largo plazo, me visualizo como un profesional integral que contribuya al bienestar animal y brinde un servicio de calidad a la comunidad.</p>
+            </div>
+
+            <div class="section">
+                <h3>EXPERIENCIA LABORAL</h3>
+                <div class="experience-item">
+                    <div class="year">2031 - ACTUAL</div>
+                    <div class="company">Centro veterinario villacolombia </div>
+                    <div class="position">Ayudante Veterinario</div>
+                    <p><strong>Funciones principales:</strong></p>
+                    <ul style="margin-left: 15px; margin-top: 8px;">
+                        <li>Asistencia en consultas veterinarias y procedimientos médicos básicos</li>
+                        <li>Atención personalizada a clientes y orientación sobre cuidado de mascotas</li>
+                        <li>Manejo y contención de animales durante exámenes y tratamientos</li>
+                        <li>Mantenimiento de la limpieza y organización de las instalaciones</li>
+                        <li>Control de inventario de medicamentos y suministros veterinarios</li>
+                        <li>Apoyo en actividades administrativas y registro de historias clínicas</li>
+                    </ul>
+                    <p><strong>Logros:</strong> Desarrollo de habilidades en el manejo de diferentes especies animales y excelente relación con los clientes, contribuyendo a la fidelización de los mismos.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>FORMACIÓN ACADÉMICA</h3>
+                <div class="education-item">
+                    <div class="year">2011 - 2025</div>
+                    <div class="institution">Institución Educativa Borrero Ayerbe</div>
+                    <div class="degree">Bachiller Académico - Graduado</div>
+                    <p><strong>Modalidad:</strong> Bachillerato Académico con énfasis en Ciencias Naturales</p>
+                    <p><strong>Competencias desarrolladas:</strong></p>
+                    <ul style="margin-left: 15px; margin-top: 8px;">
+                        <li>Competencias comunicativas en lectura, escritura y expresión oral</li>
+                        <li>Competencias matemáticas y científicas</li>
+                        <li>Competencias ciudadanas y convivencia social</li>
+                        <li>Uso básico de tecnologías de la información</li>
+                        <li>Pensamiento crítico y resolución de problemas</li>
+                    </ul>
+                </div>
+
+                <div class="education-item">
+                    <div class="year">2026 - 2031</div>
+                    <div class="institution">Universidad del Valle (Sede Cali)</div>
+                    <div class="degree">Medicina Veterinaria - Completado</div>
+                    <p><strong>Estado:</strong> Estudios completados satisfactoriamente</p>
+                    <p><strong>Especialización en:</strong></p>
+                    <ul style="margin-left: 15px; margin-top: 8px;">
+                        <li>Asistencia en medicina veterinaria clínica</li>
+                        <li>Manejo y contención animal</li>
+                        <li>Farmacología veterinaria básica</li>
+                        <li>Primeros auxilios veterinarios</li>
+                        <li>Administración de tratamientos</li>
+                        <li>Atención al cliente en servicios veterinarios</li>
+                    </ul>
+                    <p><strong>Logros académicos:</strong> Formación técnica especializada que me permite desempeñarme actualmente como ayudante veterinario, aplicando conocimientos teóricos en el campo laboral.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>HABILIDADES Y COMPETENCIAS</h3>
+                <div class="education-item">
+                    <div class="institution">Habilidades Técnicas</div>
+                    <ul style="margin-left: 15px; margin-top: 8px;">
+                        <li>Manejo básico de animales domésticos y de compañía</li>
+                        <li>Conocimientos básicos de primeros auxilios veterinarios</li>
+                        <li>Uso de herramientas informáticas básicas (Word, Excel)</li>
+                        <li>Atención al cliente y servicio personalizado</li>
+                    </ul>
+                </div>
+
+                <div class="education-item">
+                    <div class="institution">Habilidades Personales</div>
+                    <ul style="margin-left: 15px; margin-top: 8px;">
+                        <li><strong>Trabajo en equipo:</strong> Capacidad para colaborar efectivamente con compañeros</li>
+                        <li><strong>Responsabilidad:</strong> Cumplimiento puntual de tareas y compromisos</li>
+                        <li><strong>Comunicación efectiva:</strong> Habilidad para expresar ideas clearly</li>
+                        <li><strong>Adaptabilidad:</strong> Flexibilidad ante cambios y nuevos desafíos</li>
+                        <li><strong>Empatía:</strong> Capacidad de comprensión hacia clientes y animales</li>
+                        <li><strong>Organización:</strong> Planificación y gestión eficiente del tiempo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
